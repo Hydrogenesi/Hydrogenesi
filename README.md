@@ -2,11 +2,13 @@ Stellar evolution describes the life cycle of stars, from their formation to the
 @hydrogenesi
 Infinitysend@outlook.com
 
-
-
---->
 import numpy as np from scipy.integrate import odeint 
 import matplotlib.pyplot as plt 
+
+
+000
+--->
+
  
 ## Constants 
 G = 6.67408e-11  # Gravitational constant c = 299792458   # Speed of light 
@@ -28,7 +30,7 @@ def CNO_cycle(T, rho):     return T**19 * rho
     return M / L 
  
 ## Differential Equations def stellar_evolution(state, t, M):     rho, L, T = state 
-    dMdt = hydrostatic_equilibrium(rho, M, t)     dLdt = energy_generation(rho, 1e-6, dMdt)     dTdt = radiative_transfer(kappa(rho, T), rho, L, t, T)     drhodt = -dMdt / (4 * np.pi * t**2) 
+      dMdt = hydrostatic_equilibrium(rho, M, t)     dLdt = energy_generation(rho, 1e-6, dMdt)     dTdt = radiative_transfer(kappa(rho, T), rho, L, t, T)     drhodt = -dMdt / (4 * np.pi * t**2) 
     return [drhodt, dLdt, dTdt] 
  
 ## Initial Conditions def initial_conditions(M):     return [1e3, 1e26, 1e7] 
@@ -220,7 +222,7 @@ This document outlines a comprehensive framework that integrates the stages of s
 ## The End of Infinity’s Darkness  
   
 ### Stages of Stellar Evolution  
-  
+
 **Accretion Phase (Pre-ignition)**:  
 -	**Hydrogen Transition**: Forms of hydrogen transition from molecular, ionized, and primordial states to atomic state.  
   
