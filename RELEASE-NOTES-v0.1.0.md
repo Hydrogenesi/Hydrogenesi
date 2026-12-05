@@ -1,116 +1,64 @@
-# Release Notes: TAU Infrastructure v0.1.0
+# TAU Architecture v0.1.0
 
-**Release type:** Initial infrastructure release  
-**Status:** Draft  
-**Tag:** `tau-infra-v0.1.0`
+**Documentation Release**  
+**Status:** Draft release notes  
+**Architecture Version:** v1.0.0  
+**Repository:** `Hydrogenesi/Hydrogenesi`  
+**Reviewed Commit:** `849e253a1628ae4b5b8dfe2422acd712f8624107`  
+**Commit:** https://github.com/Hydrogenesi/Hydrogenesi/commit/849e253a1628ae4b5b8dfe2422acd712f8624107  
+**Release Tag:** `tau-architecture-v0.1.0` (proposed; not verified)
 
 ## Overview
 
-TAU Infrastructure v0.1.0 establishes the foundational architecture, interface definitions, validation framework, and reproducible dependency and CI infrastructure for the TAU ecosystem.
+This documentation release records the TAU architecture model and its visualization. The reviewed repository evidence supports architecture documentation and diagram presence. It does not establish an implemented runtime, CI/CD infrastructure, automated test suite, or scientific pipeline.
 
-This release formalizes architecture and platform infrastructure. It does not claim implementation of scientific execution, DESI integration, classifier workflows, or feasibility analysis.
+## Project Status
 
-## Highlights
+| Domain | Status |
+|:---|:---|
+| Architecture documentation | Verified present; README content inspected |
+| Architecture diagram | Verified present in repository tree; rendering not verified |
+| Release notes | Verified present; draft content inspected |
+| Runtime implementation | Not verified |
+| CI/CD infrastructure | Not found in reviewed repository tree |
+| Automated testing | Not found in reviewed repository tree |
+| Scientific pipeline | Not verified; outside the documented scope of this release |
 
-### Architecture foundation
+## Evidence Summary
 
-- Formal TAU architecture specification
-- Versioned runtime model
-- TUA concepts: identity, continuity, orientation, and apex
-- TAU layers:
-  - ◎ Core (8800)
-  - ▲ Apex Engine (7100)
-  - ∞ Geometry (8100)
-  - ◯ Shell (8900)
-- Ω, Σ, and Φ invariant roles
-- Standalone architecture diagram and command dependency documentation
+Evidence was collected from the repository tree and file contents at reviewed commit `849e253a1628ae4b5b8dfe2422acd712f8624107`.
 
-### Interface contracts
+| Artifact or claim | Evidence level | Finding |
+|:---|:---:|:---|
+| `README.md` | E3 — Linked | Present and inspected; it documents TAU v1.0.0 and links to the diagram |
+| `tau-architecture.svg` | E1 — Visible | Present in the repository tree; a separate render check has not been recorded |
+| `RELEASE-NOTES-v0.1.0.md` | E2 — Content verified | Present and inspected; this document is a draft |
+| Standalone TAU JSON Schema | — | Not found in the reviewed repository tree; schema material remains draft/specification content |
+| Standalone TAU interface contract or OpenAPI file | — | Not found in the reviewed repository tree |
+| CI workflows, dependency infrastructure, scripts, source, and tests | — | Corresponding directories or files were not found in the reviewed tree |
+| Tag `tau-architecture-v0.1.0` | — | Proposed only; no tag listing or release metadata was inspected |
 
-- Versioned TAU interface contract
-- Command definitions and layer mappings
-- State-variable definitions
-- Command-to-state relationships
-- Diagnostic and override models
+The commit is linked above as repository evidence. The proposed tag is deliberately not described as an existing or verified tag.
 
-## Infrastructure
+## Documented Architecture
 
-- Append-only audit-history model
-- Atomic audit-write design
-- Structured JSON event records
-- Exponential-backoff retry model
-- Retry-exhaustion and lock-timeout handling
-- Cross-process locking and async-safe audit update design
+The architecture material describes TUA concepts of identity, continuity, orientation, and apex, followed by four TAU layers:
 
-## Dependency management
+- ◎ Core (8800)
+- ▲ Apex Engine (7100)
+- ∞ Geometry (8100)
+- ◯ Shell (8900)
 
-- Constraints-based dependency management
-- Shared runtime constraints
-- Separate Pydantic v1 and v2 runtime lockfiles
-- Dedicated hash-pinned CI toolchain lockfile
-- Pinned `pip`, `pip-tools`, and `pytest`
-- Lockfile drift detection and regeneration verification
-- Offline installation and artifact-parity validation
+It also describes Ω (Omega), Σ (Sigma), and Φ (Phi) invariant roles, layer state fields, commands, and a dependency sequence. These are architecture descriptions; this release note does not assert that they are implemented as executable services or contracts.
 
-## Continuous integration
+## Release Scope
 
-Validation coverage should include:
-
-- Clean checkout and offline installation
-- Lockfile drift and regeneration checks
-- Repository requirements verification
-- Workflow linting with actionlint
-- Ubuntu, Windows, and macOS smoke validation
-- Pip cache and wheelhouse integrity checks
-
-## Testing
-
-Planned coverage includes:
-
-- Audit-history preservation and atomic writes
-- Serialization failure cleanup
-- Cross-process updates and lock recovery
-- Strict retry, timeout, and malformed-payload validation
-- Exponential backoff and retry exhaustion
-- Retry metadata generation
-
-## Documentation
-
-- Architecture specification
-- Interface contract specification
-- Artifact parity policy
-- Lockfile regeneration guide
-- CI validation guide
-- Repository requirements guide
-
-## Known limitations
-
-The following are intentionally outside v0.1.0:
-
-- Galaxy Zoo DESI integration
-- DESI schema verification
-- Appendix D field mapping generation
-- Handedness classifier implementation
-- Mock-calibration pipeline
-- HOD calibration
-- Feasibility-analysis execution
-- Power-analysis execution
-- Scientific runtime validation
-
-## Release criteria
-
-v0.1.0 is complete once validation passes for:
-
-- Clean checkout
-- Offline installation
-- Lockfile drift
-- Repository requirements
-- Workflow linting
-- Audit tests
-- Schema tests
+This is a documentation release covering the architecture model and its visualization. Runtime execution, command dispatch, state persistence, diagnostics, scientific integration, DESI processing, classifier implementation, feasibility analysis, CI validation, and automated testing are not verified as implemented by the reviewed repository evidence.
 
 ## Roadmap
 
-- **v0.2.0:** Scientific runtime integration
-- **v0.3.0:** DESI catalog and data integration
-- **v1.0.0:** Validated end-to-end TAU pipeline
+- **v0.2.0 — Scientific Runtime Integration:** proposed runtime framework, command dispatch, state persistence, and diagnostics.
+- **v0.3.0 — DESI Integration:** proposed catalog ingestion, schema extraction, field mapping, and data validation.
+- **v1.0.0 — Validated End-to-End TAU Pipeline:** proposed scientific execution and validation milestones.
+
+These roadmap items are proposals, not verified repository capabilities.
