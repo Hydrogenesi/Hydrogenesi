@@ -21,6 +21,40 @@ I build technical frameworks, simulations, and tools around hydrogen, nuclear sy
 - Building reproducible research tools and visualizations
 - Connecting physical theory with software implementation
 
+## TAU Architecture Specification v1.0.0
+
+TAU is specified as four runtime layers coordinated by TUA. This is a versioned conceptual architecture specification; it does not imply that the described runtime services or API endpoints are deployed.
+
+[Open the standalone TAU architecture diagram](tau-architecture.svg).
+
+### TUA inputs
+
+TUA is described through four top-level concepts: **identity**, **continuity**, **orientation**, and **apex**. The v1.0.0 schema leaves these as extensible objects.
+
+### Runtime layers
+
+| Layer | ID | Symbol | State |
+|:---|---:|:---:|:---|
+| Core | 8800 | ◎ | `curvature`, `spin_rate`, `core_integrity`, `invariant_set` |
+| Apex Engine | 7100 | ▲ | `pulse_strength`, `operator_phase`, `field_cohesion`, `apex_validity` |
+| Geometry | 8100 | ∞ | `harmonic_profile`, `phase_alignment`, `geometry_stability`, `resonance_load`, `identity_cohesion` |
+| Shell | 8900 | ◯ | `boundary_pressure`, `exposure_level`, `interface_status`, `shell_integrity` |
+
+Each layer defines a command set. The nominal command sequence is:
+
+```text
+INIT_CORE → LOAD_INVARIANTS → SPIN_UP → STABILIZE_CORE
+→ PULSE_APEX → FIELD_UPDATE → ROUTE_SIGNAL → SYNC_APEX
+→ GENERATE_HARMONICS → ECHO_GEOMETRY → PHASE_LOCK → DAMPEN_WAVES
+→ EXPOSE_STATE → INTERFACE_UPDATE → SEAL_BOUNDARY
+```
+
+The runtime dependency path is **TUA → ◎ Core → ▲ Apex Engine → ∞ Geometry → ◯ Shell**. Layer state fields are shown in the diagram; the schema defines diagnostics and overrides as top-level collections.
+
+### Proposed v1.1.0 evolution
+
+The next schema revision is proposed to define Ω (Omega), Σ (Sigma), and Φ (Phi) as first-class invariant objects, rather than external dependencies. It should also specify `identity_cohesion` explicitly as the identity-backbone preservation measure. These are roadmap recommendations, not part of the v1.0.0 schema.
+
 ## The Working Model
 
 ```text
