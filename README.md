@@ -1,10 +1,15 @@
 # Hydrogenesi
 
-![Project status: architecture documentation](https://img.shields.io/badge/status-architecture--documentation-blue) ![TAU architecture: v1.0.0](https://img.shields.io/badge/TAU-v1.0.0-green) ![Documentation release: v0.1.0](https://img.shields.io/badge/release-v0.1.0-lightgrey)
+[![Project status: architecture documentation](https://img.shields.io/badge/status-architecture--documentation-blue)](README.md)
+[![TAU architecture: v1.0.0](https://img.shields.io/badge/TAU-v1.0.0-green)](tau-architecture.svg)
+[![Documentation release: v0.1.0](https://img.shields.io/badge/release-v0.1.0-lightgrey)](RELEASE-NOTES-v0.1.0.md)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 **Independent research archive and software laboratory**
 
-Hydrogenesi is a research and documentation repository exploring hydrogen, nuclear systems, fluid dynamics, and the boundary between classical and quantum mechanics. The TAU materials currently documented here describe an architecture; repository evidence does not establish a deployed TAU runtime or scientific pipeline.
+This repository contains architecture documentation, diagrams, and research notes related to the TAU architecture.
+
+It should be interpreted as an architecture documentation repository rather than an installable software package, runtime implementation, or scientific-analysis framework.
 
 ## Table of Contents
 
@@ -13,6 +18,7 @@ Hydrogenesi is a research and documentation repository exploring hydrogen, nucle
 - [Repository Contents](#repository-contents)
 - [Architecture Diagram](#architecture-diagram)
 - [Version Information](#version-information)
+- [Changelog](#changelog)
 - [Installation](#installation)
 - [Local Preview](#local-preview)
 - [Evidence Status](#evidence-status)
@@ -26,53 +32,65 @@ The repository contains research papers, working documents, and TAU architecture
 
 ## TAU Architecture
 
-TAU v1.0.0 is described as four runtime layers coordinated by TUA. This is a conceptual architecture specification, not evidence that the services, commands, or API endpoints are implemented or deployed.
+TAU v1.0.0 is described as a layered architectural model organized around four primary execution domains:
 
-TUA is described through four concepts: **identity**, **continuity**, **orientation**, and **apex**. The runtime layer model is:
+| Layer | Symbol | Identifier |
+|:---|:---:|---:|
+| Core | ◎ | 8800 |
+| Apex Engine | ▲ | 7100 |
+| Geometry | ∞ | 8100 |
+| Shell | ◯ | 8900 |
 
-| Layer | ID | Symbol | State fields described |
-|:---|---:|:---:|:---|
-| Core | 8800 | ◎ | `curvature`, `spin_rate`, `core_integrity`, `invariant_set` |
-| Apex Engine | 7100 | ▲ | `pulse_strength`, `operator_phase`, `field_cohesion`, `apex_validity` |
-| Geometry | 8100 | ∞ | `harmonic_profile`, `phase_alignment`, `geometry_stability`, `resonance_load`, `identity_cohesion` |
-| Shell | 8900 | ◯ | `boundary_pressure`, `exposure_level`, `interface_status`, `shell_integrity` |
-
-The proposed dependency path is **TUA → ◎ Core → ▲ Apex Engine → ∞ Geometry → ◯ Shell**. Ω (Omega), Σ (Sigma), and Φ (Phi) are identified as invariant roles in the architecture material. Their formal schema definitions are proposed future work.
+TUA is described through identity, continuity, orientation, and apex concepts. Ω (Omega), Σ (Sigma), and Φ (Phi) are identified as invariant roles. This is conceptual documentation, not evidence of a deployed runtime or executable implementation.
 
 ## Repository Contents
 
-The repository root includes research documents and the following TAU-related files:
-
-- `README.md` — repository overview and architecture documentation
-- `tau-architecture.svg` — architecture visualization
-- `RELEASE-NOTES-v0.1.0.md` — draft documentation release notes
-
-A complete, current inventory is available in the [repository file list](https://github.com/Hydrogenesi/Hydrogenesi).
+| File | Purpose |
+|:---|:---|
+| `README.md` | Repository overview and architecture documentation |
+| `tau-architecture.svg` | Architecture visualization |
+| `RELEASE-NOTES-v0.1.0.md` | Documentation release notes |
+| `LICENSE` | MIT license terms |
+| `scripts/check_readme_links.py` | Local README link validation |
 
 ## Architecture Diagram
 
-[Open `tau-architecture.svg`](tau-architecture.svg) to view the TAU layer and command-flow diagram. The file is present in the reviewed repository tree; a separate rendering validation has not been recorded.
+Open [`tau-architecture.svg`](tau-architecture.svg) in a browser or SVG-capable editor. The file is present in the repository, but a separate SVG rendering test has not been recorded.
 
 ## Version Information
 
-- **Architecture specification:** TAU v1.0.0 (documented)
-- **Documentation release:** TAU Architecture v0.1.0 (draft)
-- **Proposed tag:** `tau-architecture-v0.1.0` (not verified as an existing repository tag)
+| Item | Version |
+|:---|:---|
+| TAU Architecture | v1.0.0 |
+| Documentation Release | v0.1.0 |
+| Proposed Release Tag | `tau-architecture-v0.1.0` (not independently verified) |
+
+## Changelog
+
+### v0.1.0
+
+- Added TAU architecture documentation.
+- Added `tau-architecture.svg`.
+- Added `RELEASE-NOTES-v0.1.0.md`.
+- Established architecture version v1.0.0.
+- Added evidence-status and repository-link documentation.
+
+See [Release Notes](RELEASE-NOTES-v0.1.0.md) for details.
 
 ## Installation
 
-This repository is documentation-focused and is not currently evidenced as an installable software package. To obtain the files locally:
+This repository is documentation-focused and is not distributed as an evidenced software package. Clone the repository to read its local files:
 
 ```bash
 git clone https://github.com/Hydrogenesi/Hydrogenesi.git
 cd Hydrogenesi
 ```
 
-No package installation is required to read the Markdown documentation or view the SVG with a browser or SVG-capable application.
+No package installation is required to read the documentation or view the SVG.
 
 ## Local Preview
 
-To serve the repository files locally with Python 3:
+Serve the repository locally with Python 3:
 
 ```bash
 python3 -m http.server 8000
@@ -82,7 +100,7 @@ Then open `http://localhost:8000/` in a browser.
 
 ## Evidence Status
 
-This summary reflects inspection of the repository tree and the listed file contents at reviewed commit [`849e253a1628ae4b5b8dfe2422acd712f8624107`](https://github.com/Hydrogenesi/Hydrogenesi/commit/849e253a1628ae4b5b8dfe2422acd712f8624107). Presence or documentation is not the same as execution or validation.
+The repository evidence available for review supports documentation and diagram artifacts. It does not establish runtime implementation or validation.
 
 | Area | Evidence-based status |
 |:---|:---|
@@ -90,22 +108,36 @@ This summary reflects inspection of the repository tree and the listed file cont
 | Architecture diagram | Present in repository tree; rendering not verified |
 | Release notes | Present; draft content inspected |
 | Runtime implementation | Not verified |
-| CI/CD workflows | Not found in the reviewed repository tree |
-| Automated tests | Not found in the reviewed repository tree |
+| CI/CD infrastructure | Not found in the reviewed repository tree |
+| Automated testing | Not found in the reviewed repository tree |
 | Scientific pipeline | Not verified; described as future scope |
-| TAU schema and interface contract files | Not found as standalone files in the reviewed repository tree |
+| TAU JSON Schema | Not found as a standalone file in the reviewed repository tree |
+| TAU interface contract or OpenAPI file | Not found in the reviewed repository tree |
 
 ## Future Work
 
-The documented roadmap proposes formal invariant schemas, runtime integration, scientific data integration, and eventual end-to-end validation. These are plans, not claims of current implementation. See [the draft release notes](RELEASE-NOTES-v0.1.0.md) for the stated roadmap and scope.
+Potential additions may include:
+
+- TAU JSON Schema
+- TAU interface contract
+- OpenAPI-style architecture specification
+- Validation tooling
+- Runtime infrastructure
+- Scientific workflow integration
+
+These items remain future work unless separately implemented and verified.
 
 ## Contributions
 
-Documentation improvements, technical corrections, and architecture review are welcome through GitHub issues or pull requests. Please distinguish proposed designs from implemented or verified repository behavior, and include reproducible evidence for implementation and validation claims.
+The repository and its architecture documentation are maintained by **James Stanley (Hydrogenesi)**.
+
+Contributions are welcome through GitHub Issues and Pull Requests. Areas of interest include architecture review, documentation, diagrams, technical corrections, consistency, and traceability.
+
+Contributors should distinguish clearly between proposed, documented, implemented, and verified work.
 
 ## License
 
-The reviewed repository tree includes `MIT License.docx`, but no standard root-level `LICENSE` file was identified in that review. Refer to the repository copy and confirm its terms before relying on a license grant.
+This project is licensed under the MIT License. See [LICENSE](LICENSE) for the full terms.
 
 ---
 
