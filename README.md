@@ -1,3 +1,6 @@
+<!-- cold-fold-pointer -->
+> **Cold Fold framework.** The current home of the Cold Fold framework and its engine is **[Phoenix-2.0-Apex-Edition](https://github.com/Hydrogenesi/Phoenix-2.0-Apex-Edition)**. Research by James Paul Stanley Jr. ([ORCID 0000-0003-1898-6907](https://orcid.org/0000-0003-1898-6907)).
+
 # HYDROGENESI
 
 **Independent research archive and software laboratory**
@@ -45,3 +48,7 @@ One atom. One law. One path.
 ---
 
 [Repositories](https://github.com/Hydrogenesi?tab=repositories) · [Projects](https://github.com/Hydrogenesi?tab=projects) · [Profile](https://github.com/Hydrogenesi)
+
+---
+
+Copyright © 2024–2026 James Paul Stanley Jr.
