@@ -1,9 +1,7 @@
-# Hydrogenesi
+<!-- cold-fold-pointer -->
+> **Cold Fold framework.** The current home of the Cold Fold framework and its engine is **[Phoenix-2.0-Apex-Edition](https://github.com/Hydrogenesi/Phoenix-2.0-Apex-Edition)**. Research by James Paul Stanley Jr. ([ORCID 0000-0003-1898-6907](https://orcid.org/0000-0003-1898-6907)).
 
-[![Project status: architecture documentation](https://img.shields.io/badge/status-architecture--documentation-blue)](README.md)
-[![TAU architecture: v1.0.0](https://img.shields.io/badge/TAU-v1.0.0-green)](tau-architecture.svg)
-[![Documentation release: v0.1.0](https://img.shields.io/badge/release-v0.1.0-lightgrey)](RELEASE-NOTES-v0.1.0.md)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+# HYDROGENESI
 
 **Independent research archive and software laboratory**
 
@@ -142,3 +140,7 @@ This project is licensed under the MIT License. See [LICENSE](LICENSE) for the f
 ---
 
 [Repositories](https://github.com/Hydrogenesi?tab=repositories) · [Projects](https://github.com/Hydrogenesi?tab=projects) · [Profile](https://github.com/Hydrogenesi)
+
+---
+
+Copyright © 2024–2026 James Paul Stanley Jr.
